@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationcasagrande.com/sitemap.xml
